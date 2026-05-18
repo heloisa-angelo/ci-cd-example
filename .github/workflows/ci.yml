@@ -11,8 +11,9 @@ on: #triggers
     - 'package-lock.json'
     - 'tsconfig.json'
 
-  #paths-ignore: # não participam do test no Action
-   # - 'README.md'
+#testando paths-ignore no pull-request
+  paths-ignore: # não participam do test no Action
+    - 'README.md'
 
 env:
   PORT: ${{ vars.PORT }}
